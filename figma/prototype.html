@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BahaGuard Butuan Prototype</title>
+  <style>
+    body { margin:0; font-family: Inter, Arial, sans-serif; background:#08111f; color:#e8f1ff; }
+    .wrap { max-width:1100px; margin:0 auto; padding:40px 20px; }
+    .nav { display:flex; justify-content:space-between; align-items:center; padding:20px; border-bottom:1px solid rgba(255,255,255,.1); position:sticky; top:0; background:#08111fcc; backdrop-filter: blur(10px); }
+    .brand { font-weight:800; }
+    a { color:#12b8ff; text-decoration:none; margin-left:18px; }
+    .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:30px; align-items:center; padding:70px 0; }
+    h1 { font-size:64px; line-height:1; margin:0; }
+    h2 { font-size:34px; margin:0 0 14px; }
+    p { color:#b9c6d8; line-height:1.7; }
+    .button { display:inline-block; background:#12b8ff; color:#08111f; padding:14px 22px; border-radius:999px; font-weight:800; margin:10px 10px 0 0; }
+    .card { background:#111d2e; border:1px solid rgba(255,255,255,.1); border-radius:28px; padding:24px; box-shadow:0 18px 45px rgba(0,0,0,.24); }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .two { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+    .metric { background:rgba(255,255,255,.06); border-radius:22px; padding:20px; }
+    input, select, textarea { width:100%; padding:14px; border:0; border-radius:16px; margin:8px 0 16px; box-sizing:border-box; }
+    label { font-weight:700; color:#d8e5f7; }
+    .pill { display:inline-block; padding:7px 12px; border-radius:999px; background:rgba(245,158,11,.18); color:#ffe4ad; font-size:12px; font-weight:800; text-transform:uppercase; }
+    .screen { padding-top:30px; margin-top:40px; border-top:1px solid rgba(255,255,255,.08); }
+    @media(max-width:800px){ .hero,.two,.grid{grid-template-columns:1fr} h1{font-size:44px} }
+  </style>
+</head>
+<body>
+  <div class="nav"><div class="brand">BahaGuard Butuan</div><div><a href="#dashboard">Dashboard</a><a href="#report">Report</a><a href="#responder">Responder</a></div></div>
+  <main class="wrap">
+    <section class="hero" id="home">
+      <div><span class="pill">Disaster Resiliency MVP</span><h1>BahaGuard Butuan</h1><p>Report floods, find open evacuation centers, and receive community alerts in one simple local platform.</p><a class="button" href="#dashboard">Open Dashboard</a><a class="button" href="#report">Submit Report</a></div>
+      <div class="card"><span class="pill">High Priority</span><h2>Libertad: knee-deep flooding</h2><p>Suggested action: avoid market access road and use the school gym evacuation center if needed.</p></div>
+    </section>
+    <section class="screen" id="report"><h2>Resident Report Form</h2><div class="card"><label>Barangay</label><select><option>Libertad</option><option>Ampayon</option></select><label>Street or landmark</label><input placeholder="Market access road"><label>Water level</label><select><option>Knee deep</option><option>Ankle deep</option></select><label>Notes</label><textarea placeholder="Describe the situation"></textarea><a class="button" href="#dashboard">Submit report</a></div></section>
+    <section class="screen" id="dashboard"><h2>Community Dashboard</h2><div class="grid"><div class="metric"><b>12</b><p>Active reports</p></div><div class="metric"><b>3</b><p>High urgency</p></div><div class="metric"><b>5</b><p>Open centers</p></div></div><div class="two" style="margin-top:22px"><div class="card"><h3>Latest report</h3><p><b>Libertad</b><br>Knee-deep flood near market access road.</p></div><div class="card"><h3>Active alert</h3><p>Avoid low-lying roads near the river. Prepare go bags.</p></div></div></section>
+    <section class="screen" id="responder"><h2>Responder Alert Panel</h2><div class="card"><label>Alert title</label><input placeholder="Avoid flooded road"><label>Severity</label><select><option>High</option><option>Medium</option></select><label>Message</label><textarea placeholder="Write safety instructions"></textarea><a class="button" href="#dashboard">Post alert</a></div></section>
+  </main>
+</body>
+</html>
